@@ -1,0 +1,69 @@
+/* In-text citation: small, slightly gray number */
+.citation-ref {
+	font-size: 0.75em;
+	color: var(--text-muted);
+	white-space: nowrap;
+	cursor: pointer;
+}
+.citation-ref:hover {
+	color: var(--text-accent);
+}
+.citation-ref.is-sup {
+	vertical-align: super;
+	font-size: 0.62em;
+	line-height: 0;
+}
+.citation-ref.is-unresolved {
+	color: var(--text-error);
+	cursor: help;
+}
+
+/* Reference list at the end of a note */
+.citations-footer {
+	margin-top: 2em;
+	padding-top: 0.6em;
+	border-top: 1px solid var(--background-modifier-border);
+	font-size: 0.85em;
+	color: var(--text-muted);
+}
+.citations-footer-title {
+	font-weight: var(--font-semibold);
+	margin-bottom: 0.4em;
+}
+.citations-footer-item {
+	display: flex;
+	gap: 0.6em;
+	margin: 0.15em 0;
+}
+.citations-footer-num {
+	flex: none;
+	min-width: 2.2em;
+}
+.citations-footer-link {
+	color: var(--link-color);
+	cursor: pointer;
+}
+.citations-footer-link:hover {
+	color: var(--link-color-hover);
+	text-decoration: underline;
+}
+.citations-footer-link.is-unresolved {
+	color: var(--text-error);
+	cursor: help;
+}
+.citations-footer-pages {
+	color: var(--text-faint);
+}
+
+/* Author-date styles: (Author, Year) */
+.citation-ref.is-text {
+	font-size: 0.85em;
+}
+.citations-footer-item.is-hanging {
+	padding-left: 2em;
+	text-indent: -2em;
+}
+.citations-footer-item.is-hanging > span {
+	text-indent: 0;
+	display: inline;
+}
